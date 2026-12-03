@@ -182,7 +182,7 @@ figcaption{font-size:14px;line-height:1.35;color:var(--muted);margin-top:8px}
 .cv-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end;margin-top:clamp(24px,4vh,48px)}
 .cv-top .lead{grid-column:1/7;margin:0;text-align:justify;hyphens:auto}
 .cv-top .contact{grid-column:9/13}
-.cv{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:56px 24px;padding-block:clamp(36px,6vh,72px);border-top:1px solid var(--line)}
+.cv{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto 1fr;gap:56px 24px;padding-block:clamp(36px,6vh,72px);border-top:1px solid var(--line)}
 .cv .edu{grid-column:1/4}
 .cv .por{grid-column:4/7}
 .cv .exp{grid-column:7/13;grid-row:1/3}
@@ -233,3 +233,4 @@ figcaption{font-size:14px;line-height:1.35;color:var(--muted);margin-top:8px}
 @media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}.work .a img{transition:none}}
 @media print{.head,.lb,.pager{display:none}.rise{opacity:1;transform:none}}
 .zoom img,.work img,.about img,.por img{width:100%}
+.lim-m{max-width:620px}.lim-s{max-width:340px}
