@@ -234,3 +234,6 @@ figcaption{font-size:14px;line-height:1.35;color:var(--muted);margin-top:8px}
 @media print{.head,.lb,.pager{display:none}.rise{opacity:1;transform:none}}
 .zoom img,.work img,.about img,.por img{width:100%}
 .lim-m{max-width:620px}.lim-s{max-width:340px}
+.mgrid{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:24px;align-items:start}
+.mgrid .stack{display:grid;gap:24px}
+@media(max-width:600px){.mgrid{grid-template-columns:1fr}}
